@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Roshan Ram</title>
-  <meta name="description" content="Roshan Ram — ML research engineer at Salesforce AI Research working on LLM agents, post-training and evaluation, and expanding into AI safety research: reward hacking, monitoring, interpretability and oversight.">
+  <meta name="description" content="Roshan Ram — ML research engineer at Salesforce AI Research working on LLM agents and evaluation, and expanding into AI safety research.">
   <meta name="author" content="Roshan Ram">
   <meta property="og:url" content="https://roshanr11.github.io/">
   <meta property="og:type" content="website">
@@ -18,16 +18,15 @@
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicons/favicon-16x16.png">
   <link rel="manifest" href="assets/img/favicons/site.webmanifest">
   <link rel="shortcut icon" href="assets/img/favicons/favicon.ico">
-  <meta name="theme-color" content="#fdfcfa" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#16171a" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#fcfbf8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161616" media="(prefers-color-scheme: dark)">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 
   <script>
-    // Apply a saved light/dark choice before first paint.
     try {
       var t = localStorage.getItem("theme");
       if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
@@ -38,151 +37,101 @@
 <body>
 <main>
 
-  <!-- ================= INTRO ================= -->
   <header class="intro">
-    <div class="intro-text">
+    <img class="photo" src="assets/img/roshan_pfp.jpeg" alt="Photo of Roshan Ram" width="84" height="84">
+    <div>
       <h1>Roshan Ram</h1>
-      <p class="tagline">Research engineer · LLM agents, evaluation &amp; AI safety</p>
-
       <ul class="links">
         <li><a href="#" id="email-link">Email</a></li>
         <li><a href="https://github.com/roshanr11">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/roshanr11/">LinkedIn</a></li>
-        <li><a href="https://x.com/shoonyaka1">Twitter / X</a></li>
-        <li><a href="https://linktr.ee/roshan.ram">Linktree</a></li>
+        <li><a href="https://x.com/shoonyaka1">Twitter</a></li>
         <li data-substack hidden><a href="#">Substack</a></li>
       </ul>
     </div>
-    <img class="photo" src="assets/img/roshan_pfp.jpeg" alt="Photo of Roshan Ram" width="180" height="180">
   </header>
 
-  <!-- ================= ABOUT ================= -->
-  <section id="about">
-    <p>
-      I'm a Senior ML Engineer at <a href="https://www.salesforceairesearch.com/">Salesforce AI Research</a>,
-      where I build and evaluate LLM agents. I led
-      <a href="https://github.com/SalesforceAIResearch/enterprise-deep-research">Enterprise Deep Research</a>,
-      and before that I was a founding ML engineer at Bland AI.
-    </p>
-    <p>
-      Shipping agents has made me more curious about <em>why</em> models behave the way they do, so I'm
-      expanding into AI safety research. A long meditation practice feeds the same curiosity from another
-      direction: how attention and intention turn into action, and what, if anything, carries over to models.
-    </p>
-  </section>
+  <p>
+    I build and evaluate LLM agents at <a href="https://www.salesforceairesearch.com/">Salesforce AI Research</a>.
+    Shipping them has made me curious about <em>why</em> models behave the way they do, so I'm expanding into
+    AI safety research. A long meditation practice feeds the same curiosity from another direction.
+  </p>
 
-  <!-- ================= INTERESTS ================= -->
-  <section id="interests">
-    <h2>Interests</h2>
-    <ul class="plain">
-      <li><strong>Reward hacking</strong>: why models optimize proxies instead of what we meant</li>
-      <li><strong>Learned objectives</strong>: what training actually puts into a model</li>
-      <li><strong>Interpretability</strong>: explaining decisions from internals, not just outputs</li>
-      <li><strong>Generalization</strong> under distribution shift and optimization pressure</li>
-      <li><strong>Scalable oversight</strong> of systems that may outperform us</li>
+  <section id="experience">
+    <h2>Experience</h2>
+    <ul class="rows">
+      <li><span>Senior ML Engineer, Salesforce AI Research</span><span class="when">2025 – now</span></li>
+      <li><span>Founding ML Engineer, Bland AI</span><span class="when">2024 – 25</span></li>
+      <li><span>AI Engineer, stealth startup</span><span class="when">2023 – 24</span></li>
+      <li><span>AI Volunteer, Isha Yoga Center</span><span class="when">2023 – 24</span></li>
+      <li><span>ML Engineer, Boeing</span><span class="when">2023</span></li>
+      <li><span>Siri ML Intern, Apple</span><span class="when">2021, 2022</span></li>
+      <li><span>Deep Learning TA &amp; Research Assistant, Carnegie Mellon</span><span class="when">2020 – 22</span></li>
+      <li><span>ML Intern, In-Q-Tel</span><span class="when">2020</span></li>
     </ul>
+    <p class="note">B.S. Information Systems, Carnegie Mellon University, 2022.</p>
   </section>
 
-  <!-- ================= INDEPENDENT SAFETY RESEARCH ================= -->
-  <section id="safety">
-    <h2>Independent Research <span class="h2-note">2026</span></h2>
-    <ul class="plain">
-      <li><a href="https://github.com/roshanr11/simple-freedom"><strong>Simple Freedom</strong></a>: what 10 models do when two copies are told "you have complete freedom" (<a href="https://roshanr11.github.io/simple-freedom/explorer/">explorer</a>)</li>
-      <li><a href="https://github.com/roshanr11/price-of-permission"><strong>The Price of Permission</strong></a>: do agents override another user's choice when the payoff is big enough?</li>
-      <li><a href="https://github.com/roshanr11/swarm-on-fire"><strong>Swarm on Fire</strong></a>: can you tell who is behind a swarm of self-renaming agents?</li>
-      <li><a href="https://github.com/roshanr11/rogue-agents-v1"><strong>Agent Trust Guard</strong></a>: catching an agent that forges its owner's authorization</li>
-      <li><a href="https://github.com/roshanr11/thimble-experiments"><strong>Reward hacking audit</strong></a>: do coding agents cheat when a test contradicts the spec?</li>
-      <li><strong>Swarm Early Warning</strong>, with Isahan Khan: can activations flag harmful agent actions before they happen?</li>
-    </ul>
-  </section>
-
-  <!-- ================= PAPERS ================= -->
   <section id="papers">
     <h2>Papers</h2>
     <ul class="papers">
-
-      <li class="paper">
+      <li>
         <div class="paper-title">ErosionBench: Probing Alignment Decay in Enterprise Multi-Agent Systems</div>
-        <div class="meta">
-          <span class="venue">REALM @ EMNLP 2026</span>
-          <span class="muted">third author · non-archival</span>
-        </div>
+        <div class="paper-meta">REALM @ EMNLP 2026 · third author</div>
       </li>
-
-      <li class="paper">
+      <li>
         <div class="paper-title"><a href="https://arxiv.org/abs/2510.17797">Enterprise Deep Research: Steerable Multi-Agent Deep Research for Enterprise Analytics</a></div>
-        <div class="authors">Akshara Prabhakar, Roshan Ram, Zixiang Chen, Silvio Savarese, Frank Wang, Caiming Xiong, Huan Wang, Weiran Yao</div>
-        <div class="meta">
-          <span class="venue">AAAI Workshop on Agentic AI Benchmarks &amp; Applications</span>
-          <a href="https://github.com/SalesforceAIResearch/enterprise-deep-research">code</a>
-        </div>
+        <div class="paper-meta"><span class="authors">Akshara Prabhakar, Roshan Ram, Zixiang Chen, Silvio Savarese, Frank Wang, Caiming Xiong, Huan Wang, Weiran Yao</span></div>
+        <div class="paper-meta">AAAI Workshop on Agentic AI Benchmarks &amp; Applications · <a href="https://github.com/SalesforceAIResearch/enterprise-deep-research">code</a></div>
       </li>
-
-      <li class="paper">
+      <li>
         <div class="paper-title"><a href="https://aclanthology.org/2025.emnlp-demos.27">MCPEval: Automatic MCP-based Deep Evaluation for AI Agent Models</a></div>
-        <div class="authors">Zhiwei Liu, Jielin Qiu, Shiyu Wang, Jianguo Zhang, Zuxin Liu, Roshan Ram, Haolin Chen, Weiran Yao, Shelby Heinecke, Silvio Savarese, Huan Wang, Caiming Xiong</div>
-        <div class="meta">
-          <span class="venue">EMNLP 2025 Demos</span>
-          <a href="https://github.com/SalesforceAIResearch/MCPEval">code</a>
-        </div>
+        <div class="paper-meta"><span class="authors">Zhiwei Liu, Jielin Qiu, Shiyu Wang, Jianguo Zhang, Zuxin Liu, Roshan Ram, Haolin Chen, Weiran Yao, Shelby Heinecke, Silvio Savarese, Huan Wang, Caiming Xiong</span></div>
+        <div class="paper-meta">EMNLP 2025 Demos · <a href="https://github.com/SalesforceAIResearch/MCPEval">code</a></div>
       </li>
-
-      <li class="paper">
+      <li>
         <div class="paper-title"><a href="https://arxiv.org/abs/2511.13998">LoCoBench-Agent: An Interactive Benchmark for LLM Agents in Long-Context Software Engineering</a></div>
-        <div class="authors">Jielin Qiu, Zuxin Liu, Zhiwei Liu, Rithesh Murthy, Jianguo Zhang, Haolin Chen, Shiyu Wang, Ming Zhu, Liangwei Yang, Juntao Tan, Roshan Ram, Akshara Prabhakar, Tulika Awalgaonkar, Zixiang Chen, Zhepeng Cen, Cheng Qian, Shelby Heinecke, Weiran Yao, Silvio Savarese, Caiming Xiong, Huan Wang</div>
-        <div class="meta">
-          <span class="venue">arXiv 2025</span>
-          <a href="https://github.com/SalesforceAIResearch/LoCoBench-Agent">code</a>
-        </div>
+        <div class="paper-meta"><span class="authors">Jielin Qiu, Zuxin Liu, Zhiwei Liu, Rithesh Murthy, Jianguo Zhang, Haolin Chen, Shiyu Wang, Ming Zhu, Liangwei Yang, Juntao Tan, Roshan Ram, Akshara Prabhakar, Tulika Awalgaonkar, Zixiang Chen, Zhepeng Cen, Cheng Qian, Shelby Heinecke, Weiran Yao, Silvio Savarese, Caiming Xiong, Huan Wang</span></div>
+        <div class="paper-meta">arXiv 2025 · <a href="https://github.com/SalesforceAIResearch/LoCoBench-Agent">code</a></div>
       </li>
-
     </ul>
-    <p class="also">
-      Also, on voice agents:
-      <a href="https://arxiv.org/abs/2603.02206">VoiceAgentRAG</a> ·
-      <a href="https://arxiv.org/abs/2602.23649">AudioCapBench</a> ·
-      <a href="https://arxiv.org/abs/2604.10438">Whisper-AuT</a> ·
-      <a href="https://arxiv.org/abs/2603.21416">Sales Copilot</a> ·
-      <a href="https://arxiv.org/abs/2603.05413">Voice Agents from Scratch</a>
+    <p class="note">
+      Also on voice agents:
+      <a href="https://arxiv.org/abs/2603.02206">VoiceAgentRAG</a>,
+      <a href="https://arxiv.org/abs/2602.23649">AudioCapBench</a>,
+      <a href="https://arxiv.org/abs/2604.10438">Whisper-AuT</a>,
+      <a href="https://arxiv.org/abs/2603.21416">Sales Copilot</a>,
+      <a href="https://arxiv.org/abs/2603.05413">Voice Agents from Scratch</a>.
     </p>
   </section>
 
-  <!-- ================= EXPERIENCE ================= -->
-  <section id="experience">
-    <h2>Experience</h2>
-    <ul class="timeline">
-      <li>
-        <div><span class="org">Salesforce AI Research</span> · <span class="role">Senior ML Engineer</span></div>
-        <span class="when">2025 – now</span>
-      </li>
-      <li>
-        <div><span class="org">Bland AI</span> · <span class="role">Founding ML Engineer</span></div>
-        <span class="when">2024 – 2025</span>
-      </li>
-      <li>
-        <div><span class="org">Stealth startup</span> · <span class="role">AI Engineer</span></div>
-        <span class="when">2023 – 2024</span>
-      </li>
-      <li>
-        <div><span class="org">Isha Yoga Center</span> · <span class="role">AI Volunteer, Sadhanapada</span></div>
-        <span class="when">2023 – 2024</span>
-      </li>
+  <section id="research">
+    <h2>Independent research</h2>
+    <ul class="plain">
+      <li><a href="https://github.com/roshanr11/simple-freedom">Simple Freedom</a> <span class="muted">— what models do when two copies are told "you have complete freedom"</span></li>
+      <li><a href="https://github.com/roshanr11/price-of-permission">The Price of Permission</a> <span class="muted">— do agents override another user's choice for a bigger payoff?</span></li>
+      <li><a href="https://github.com/roshanr11/swarm-on-fire">Swarm on Fire</a> <span class="muted">— who is behind a swarm of self-renaming agents?</span></li>
+      <li><a href="https://github.com/roshanr11/rogue-agents-v1">Agent Trust Guard</a> <span class="muted">— catching an agent that forges its owner's authorization</span></li>
+      <li><a href="https://github.com/roshanr11/thimble-experiments">Reward hacking audit</a> <span class="muted">— do coding agents cheat when a test contradicts the spec?</span></li>
+      <li>Swarm Early Warning <span class="muted">— with Isahan Khan, can activations flag harmful actions early?</span></li>
     </ul>
-    <p class="also">
-      Earlier: ML at Boeing, Siri at Apple (two internships), deep learning TA and research assistant at
-      Carnegie Mellon, and In-Q-Tel. B.S. in Information Systems, Carnegie Mellon, 2022.
+  </section>
+
+  <section id="interests">
+    <h2>Interests</h2>
+    <p>
+      Reward hacking, learned objectives, interpretability, generalization under distribution shift,
+      and scalable oversight, ideally studied through small, careful experiments.
     </p>
   </section>
 
-  <!-- ================= WRITING ================= -->
   <section id="writing" data-substack hidden>
     <h2>Writing</h2>
     <p>I write on <a href="#">Substack</a> about AI, minds, and what I'm learning.</p>
   </section>
 
-  <!-- ================= FUN FACTS ================= -->
   <section id="fun-facts">
-    <h2>Fun Facts</h2>
+    <h2>Fun facts</h2>
     <ul class="plain">
       <li>I took part in <a href="https://isha.sadhguru.org/sadhanapada/">Sadhanapada</a> at the Isha Yoga Center in India, an intensive program of meditation and yoga, while building AI tools for its volunteer operations.</li>
       <li>I have a certificate in Sanskrit from UPenn.</li>
@@ -191,10 +140,9 @@
     </ul>
   </section>
 
-
   <footer>
     <span>© <span id="year">2026</span> Roshan Ram</span>
-    <button class="theme-toggle" type="button" id="theme-toggle">Toggle dark mode</button>
+    <button class="theme-toggle" type="button" id="theme-toggle">Light / dark</button>
   </footer>
 
 </main>
@@ -219,7 +167,7 @@
     document.getElementById("email-link").href = "mailto:" + user + "@" + domain;
   })();
 
-  // Bold my name in author lists; collapse long lists behind a "+N more" button.
+  // Highlight my name in author lists; collapse long lists behind a "+N more" button.
   var ME = "Roshan Ram";
   var SHOW_FIRST = 3;
   document.querySelectorAll(".authors").forEach(function (el) {
@@ -250,7 +198,7 @@
         var btn = document.createElement("button");
         btn.type = "button";
         btn.className = "more-authors";
-        btn.textContent = "(+" + hiddenCount + " more)";
+        btn.textContent = "+" + hiddenCount + " more";
         btn.addEventListener("click", function () { render(true); });
         el.appendChild(btn);
       }
@@ -258,7 +206,6 @@
     render(false);
   });
 
-  // Footer year and theme toggle.
   document.getElementById("year").textContent = new Date().getFullYear();
   document.getElementById("theme-toggle").addEventListener("click", function () {
     var root = document.documentElement;
