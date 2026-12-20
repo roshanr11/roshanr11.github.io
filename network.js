@@ -188,23 +188,23 @@
       var a = byId[e[0]], b = byId[e[1]];
       if (!a || !b) return;
       var len = Math.hypot(a.x - b.x, a.y - b.y);
-      ctx.strokeStyle = rgba(colors.ink, len > 300 ? 0.06 : 0.13);
+      ctx.strokeStyle = rgba(colors.ink, len > 300 ? 0.11 : 0.24);
       ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
     });
 
     pulses.forEach(function (p) {
       var a = byId[p.from], b = byId[p.to], t = Math.min(p.t, 1);
       var hx = a.x + (b.x - a.x) * t, hy = a.y + (b.y - a.y) * t;
-      ctx.strokeStyle = rgba(colors.hot, 0.35 * (1 - t * 0.5));
-      ctx.lineWidth = 1.2;
+      ctx.strokeStyle = rgba(colors.hot, 0.5 * (1 - t * 0.4));
+      ctx.lineWidth = 1.4;
       ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(hx, hy); ctx.stroke();
       ctx.fillStyle = rgba(colors.hot, 0.8);
       ctx.beginPath(); ctx.arc(hx, hy, 2, 0, Math.PI * 2); ctx.fill();
     });
 
     nodes.forEach(function (n) {
-      ctx.fillStyle = n.energy > 0.02 ? rgba(colors.hot, 0.35 + 0.6 * n.energy) : rgba(colors.ink, 0.32);
-      ctx.beginPath(); ctx.arc(n.x, n.y, 2 + 2.3 * n.energy, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = n.energy > 0.02 ? rgba(colors.hot, 0.45 + 0.55 * n.energy) : rgba(colors.ink, 0.55);
+      ctx.beginPath(); ctx.arc(n.x, n.y, 2.4 + 2.3 * n.energy, 0, Math.PI * 2); ctx.fill();
     });
 
     veil();
