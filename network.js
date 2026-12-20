@@ -170,7 +170,7 @@
 
   // Fade whatever sits behind the text column so the page stays readable.
   function veil() {
-    var edge = 50, a = narrow ? 0.78 : 0.92;
+    var edge = 50, a = narrow ? 0.6 : 0.72;
     var left = narrow ? -edge : colLeft - 10, right = narrow ? W + edge : colRight + 10;
     var g = ctx.createLinearGradient(left - edge, 0, right + edge, 0);
     var f = edge / (right - left + 2 * edge);
